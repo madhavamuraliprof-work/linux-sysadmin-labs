@@ -1,0 +1,18 @@
+# SysAdmin & NOC Operations Lab
+
+Hands-on Linux system administration practice on a 2-node virtual testbed (**Rocky Linux 9.9** + **Kali Linux**). AI helped write these notes; the raw captures are from commands I ran.
+
+## Topology
+```text
+[Kali Linux 192.168.116.129] --(SSH / Git)--> [Rocky Linux 9.9 192.168.116.133]
+     (Control / Repo)                             (Nginx / Permissions / Logs / SELinux)
+```
+
+## What's Here
+- **Linux labs (start here):** `L01` server orientation, `L02` filesystem navigation, `L07` least-privilege permissions, `L11` log search, `R16` SELinux web root.
+- **Git lab:** `git-basics` — recorded Git log, tags, and reflog from my practice repo.
+- `INCIDENT_NOTES.md` — short root-cause note from a Git history mistake.
+- `RUNBOOKS.md` — short "symptom -> check -> fix" notes I can repeat without help.
+
+## Proof & Verification
+Each lab folder has `README.md` and `output/` with dated raw `script` captures from my runs.
