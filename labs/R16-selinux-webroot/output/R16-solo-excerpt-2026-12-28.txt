@@ -1,0 +1,80 @@
+Dec 28 23:39:46 localhost.localdomain nginx[2482]: nginx: configuration file /etc/nginx/nginx.conf test failedm
+Dec 28 23:39:46 localhost.localdomain systemd[1]: 0;1;39m0;1;31m0;1;39mnginx.service: Control process exited, code=exited, status=1/FAILURE0mm
+Dec 28 23:39:46 localhost.localdomain systemd[1]: 0;1;38;5;185m0;1;39m0;1;38;5;185mnginx.service: Failed with result 'exit-code'.0mm
+Dec 28 23:39:46 localhost.localdomain systemd[1]: 0;1;31m0;1;39m0;1;31mFailed to start The nginx HTTP and reverse proxy server.0mm
+CCCCCCCCCCCCCCCCCCCCCCCCCCsudonsemanage?porth-ao-tyhttp_port_tc-pftcp$8889udo semanage port -a -t http_port_t -p tcp 888927m
+CCCCCCCCCCCCCCCCCCCCCCCCCCC25Pyssudotsystemctlnrestartonginxnf.d]$ sudo semanage port -a -t http_port_t -p tcp 8889
+CCCCCCCCCCCCCCCCCCCCCCCCCCC25Pystemctlestatus-nginxhttp_port_t.-p$tcpu8889ystemctl restart nginx
+0;1;32m●0m nginx.service - The nginx HTTP and reverse proxy serverm
+     Loaded: loaded (8;;file://localhost.localdomain/usr/lib/systemd/system/nginx.service/usr/lib/systemd/system/nginx.service8;;; 0;1;32menabled0m; preset: 0;1;38;5;185mdisabled0m)m8;;
+     Active: 0;1;32mactive (running)0m since Mon 2026-12-28 23:41:25 IST; 3s agom
+    Process: 2515 ExecStartPre=/usr/bin/rm -f /run/nginx.pid (code=exited, status=0/SUCCESS)m
+    Process: 2516 ExecStartPre=/usr/sbin/nginx -t (code=exited, status=0/SUCCESS)m
+    Process: 2517 ExecStart=/usr/sbin/nginx (code=exited, status=0/SUCCESS)m
+   Main PID: 2518 (nginx)m
+      Tasks: 3 (limit: 10389)m
+     Memory: 3.3M (peak: 3.4M)m
+	CPU: 32msm
+     CGroup: /system.slice/nginx.servicem
+	     ├─0;38;5;245m2518 "nginx: master process /usr/sbin/nginx"0mm
+	     ├─0;38;5;245m2519 "nginx: worker process"0mm
+	     └─0;38;5;245m2520 "nginx: worker process"0mm
+m
+Dec 28 23:41:25 localhost.localdomain systemd[1]: Starting The nginx HTTP and reverse proxy server...m
+Dec 28 23:41:25 localhost.localdomain nginx[2516]: nginx: the configuration file /etc/nginx/nginx.conf syntax is okm
+Dec 28 23:41:25 localhost.localdomain nginx[2516]: nginx: configuration file /etc/nginx/nginx.conf test is successfulm
+Dec 28 23:41:25 localhost.localdomain systemd[1]: Started The nginx HTTP and reverse proxy server.m
+CCCCCCCCCCCCCCCCCCCCCCCCCCcurln-ichttp://127.0.0.1:8889alhost conf.d]$ K7mcurlt-ishttp://127.0.0.1:888927m
+HTTP/1.1 200 OK
+1mServer0m: nginx/1.20.1
+1mDate0m: Mon, 28 Dec 2026 18:11:44 GMT
+1mContent-Type0m: text/html
+1mContent-Length0m: 21
+1mLast-Modified0m: Mon, 28 Dec 2026 17:34:14 GMT
+1mConnection0m: keep-alive
+1mETag0m: "6b329d96-15"
+1mAccept-Ranges0m: bytes
+
+<h1>hello world</h1>
+0;rocky@localhost:/etc/nginx/conf.d?2004h[rocky@localhost conf.d]$ ss -tulnp
+Netidl	     State	   Recv-Q	 Send-Q		      Local Address:Port		Peer Address:Port	 Process
+udp	     UNCONN	   0		 0			  127.0.0.1:323			     0.0.0.0:*
+udp	     UNCONN	   0		 0			      [::1]:323				[::]:*
+tcp	     LISTEN	   0		 128			    0.0.0.0:22			     0.0.0.0:*
+tcp	     LISTEN	   0		 511			    0.0.0.0:80			     0.0.0.0:*
+tcp	     LISTEN	   0		 511			    0.0.0.0:8888		     0.0.0.0:*
+tcp	     LISTEN	   0		 511			    0.0.0.0:8889		     0.0.0.0:*
+tcp	     LISTEN	   0		 511			    0.0.0.0:8080		     0.0.0.0:*
+tcp	     LISTEN	   0		 511			    0.0.0.0:8089		     0.0.0.0:*
+tcp	     LISTEN	   0		 128			       [::]:22				[::]:*
+tcp	     LISTEN	   0		 511			       [::]:80				[::]:*
+0;rocky@localhost:/etc/nginx/conf.d?2004h[rocky@localhost conf.d]$ 7mcurl -i http://localhost:888927m
+7msudo semanage port -l -C27mACCcurl -i http://localhost:8889
+sudo semanage port -l -C
+HTTP/1.1 200 OK
+1mServer0m: nginx/1.20.1
+1mDate0m: Mon, 28 Dec 2026 18:13:12 GMT
+1mContent-Type0m: text/html
+1mContent-Length0m: 21
+1mLast-Modified0m: Mon, 28 Dec 2026 17:34:14 GMT
+1mConnection0m: keep-alive
+1mETag0m: "6b329d96-15"
+1mAccept-Ranges0m: bytes
+
+<h1>hello world</h1>
+SELinux Port Type	       Proto	Port Number
+
+http_port_t		       tcp	8888, 8081, 8089, 8899, 8889
+0;rocky@localhost:/etc/nginx/conf.d?2004h[rocky@localhost conf.d]$ 7msudo semanage port -d -p tcp 889927m
+7msudo semanage port -d -p tcp 808127m
+7msudo semanage port -l -C27m
+7mexit27mAAACCCCCCCCCCCCCCCCCCCCCCsudo semanage port -d -p tcp 8899
+sudo semanage port -d -p tcp 8081
+sudo semanage port -l -C
+exit
+SELinux Port Type	       Proto	Port Number
+
+http_port_t		       tcp	8888, 8089, 8889
+exit
+
+Script done on 2026-12-28 23:44:10+05:30 [COMMAND_EXIT_CODE="0"]
