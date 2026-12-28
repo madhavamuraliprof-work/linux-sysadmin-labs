@@ -1,5 +1,24 @@
-Script started on 2026-12-28 23:50:38+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="136" LINES="32"]
-]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ exit
+Script started on 2026-12-28 23:53:13+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="136" LINES="32"]
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mls -Zd /srv/r16-solo[27mls -Zd /srv/r16-solo
+[?2004lunconfined_u:object_r:httpd_sys_content_t:s0 [0m[01;34m/srv/r16-solo[0m
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo semanage port -l -C[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo semanage port -l -C
+[?2004l[sudo] password for rocky: 
+SELinux Port Type              Proto    Port Number
+
+http_port_t                    tcp      8888, 8089, 8889
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mcurl -i http://localhost:8889[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccurl -i http://localhost:8889
+[?2004lHTTP/1.1 200 OK
+[1mServer[0m: nginx/1.20.1
+[1mDate[0m: Mon, 28 Dec 2026 18:23:54 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 21
+[1mLast-Modified[0m: Mon, 28 Dec 2026 17:34:14 GMT
+[1mConnection[0m: keep-alive
+[1mETag[0m: "6b329d96-15"
+[1mAccept-Ranges[0m: bytes
+
+<h1>hello world</h1>
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mexit[27mexit
 [?2004lexit
 
-Script done on 2026-12-28 23:51:54+05:30 [COMMAND_EXIT_CODE="0"]
+Script done on 2026-12-28 23:54:27+05:30 [COMMAND_EXIT_CODE="0"]
