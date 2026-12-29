@@ -1,0 +1,20 @@
+Script started on 2026-12-29 23:42:02+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="136" LINES="32"]
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mid ravi[27mid ravi
+[?2004luid=1001(ravi) gid=1002(ravi) groups=1002(ravi),1001(webdevs)
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mgetent passwd ravi[27mgetent passwd ravi
+[?2004lravi:x:1001:1002:a test user:/home/ravi:/bin/bash
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mgetent group webdevs[27mgetent group webdevs
+[?2004lwebdevs:x:1001:rocky,ravi
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo chage -l ravi[27msudo chage -l ravi
+[?2004l[sudo] password for rocky: 
+Last password change					: password must be changed
+Password expires					: password must be changed
+Password inactive					: password must be changed
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-29 23:43:03+05:30 [COMMAND_EXIT_CODE="0"]
