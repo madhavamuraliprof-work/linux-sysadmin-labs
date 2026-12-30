@@ -1,0 +1,18 @@
+Script started on 2026-12-30 22:42:25+05:30 [TERM="xterm-256color" TTY="/dev/pts/4" COLUMNS="135" LINES="32"]
+]0;rocky@localhost:/home[?2004h[rocky@localhost home]$ [7msudo ls -a /etc/skel[27msudo ls -a /etc/skel
+[?2004l[sudo] password for rocky: 
+.  ..  .bash_logout  .bash_profile  .bashrc  welcome.txt
+]0;rocky@localhost:/home[?2004h[rocky@localhost home]$ [7msudo ls -la /home/meera[27msudo ls -la /home/meera
+[?2004ltotal 16
+drwx------. 2 meera meera  81 Dec 30 22:30 .
+drwxr-xr-x. 5 root  root   44 Dec 30 22:30 ..
+-rw-r--r--. 1 meera meera  18 Apr 30  2024 .bash_logout
+-rw-r--r--. 1 meera meera 141 Apr 30  2024 .bash_profile
+-rw-r--r--. 1 meera meera 492 Apr 30  2024 .bashrc
+-rw-r--r--. 1 meera meera   8 Dec 30 22:29 welcome.txt
+]0;rocky@localhost:/home[?2004h[rocky@localhost home]$ V[K[7msudo ls -a /home/ravi[27msudo ls -a /home/ravi
+[?2004l.  ..  .bash_logout  .bash_profile  .bashrc
+]0;rocky@localhost:/home[?2004h[rocky@localhost home]$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2026-12-30 22:43:45+05:30 [COMMAND_EXIT_CODE="0"]
