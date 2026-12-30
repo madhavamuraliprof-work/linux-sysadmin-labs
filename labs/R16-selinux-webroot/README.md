@@ -1,6 +1,6 @@
 # R16 — SELinux Web Root
 
-**Ticket:** Northstar Logistics `#1116` (status site 403 under Enforcing SELinux)  
+**Ticket:** Northstar Logistics `#1116` (practice scenario) (status site 403 under Enforcing SELinux)  
 **Host:** Rocky Linux 9.9 (`192.168.116.133`, SELinux `Enforcing`)  
 **RCA:** none written
 
@@ -35,3 +35,7 @@
 **Round 2 proof:** `output/R16-round2-2026-12-26.txt` (raw `script` capture from my run).
 
 **Round 1 proof:** `output/R16-selinux-webroot-2026-12-25.txt` (raw `script` capture from my run).
+
+## Solo redo (2026-12-28, port 8889)
+Redone using man pages only: folder label, port label and nginx config.
+Proof: `output/R16-verify.txt`
