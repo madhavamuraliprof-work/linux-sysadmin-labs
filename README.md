@@ -13,7 +13,7 @@ Hands-on Linux system administration practice on a 2-node virtual testbed (**Roc
 - **Git lab:** `git-basics` — recorded Git log, tags, and reflog from my practice repo.
 - `INCIDENT_NOTES.md` — short root-cause note from a Git history mistake.
 - `RUNBOOKS.md` — short "symptom -> check -> fix" notes I can repeat without help.
-- **In progress:** `L16` user onboarding (users, groups, password expiry, /etc/skel done; SSH pending).
+- **In progress:** `L16` user onboarding (users, groups, password expiry, /etc/skel done; SSH key deployed (`ssh-copy-id`)).
 
 ## Proof & Verification
 Each lab folder has `README.md` and `output/` with dated raw `script` captures from my runs.

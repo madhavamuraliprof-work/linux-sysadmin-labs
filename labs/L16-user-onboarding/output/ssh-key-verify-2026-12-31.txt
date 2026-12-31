@@ -1,0 +1,11 @@
+Script started on 2026-12-31 23:40:02+05:30 [COMMAND="ssh -i ~/.ssh/ravi_key ravi@192.168.116.133 "whoami && id && ls -ld ~/.ssh ~/.ssh/authorized_keys"" TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="135" LINES="32"]
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Enter passphrase for key '/home/kali/.ssh/ravi_key': 
+ravi
+uid=1001(ravi) gid=1002(ravi) groups=1002(ravi),1001(webdevs) context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023
+drwx------. 2 ravi ravi 29 Dec 31 23:38 /home/ravi/.ssh
+-rw-------. 1 ravi ravi 90 Dec 31 23:38 /home/ravi/.ssh/authorized_keys
+
+Script done on 2026-12-31 23:40:05+05:30 [COMMAND_EXIT_CODE="0"]
