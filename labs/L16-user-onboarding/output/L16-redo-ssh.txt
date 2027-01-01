@@ -1,0 +1,17 @@
+arun
+uid=1003(arun) gid=1004(arun) groups=1004(arun),1001(webdevs) context=unconfined_u:unconfined_r:unconfined_t:s0-s0:c0.c1023
+/home/arun:
+total 16
+drwx------. 3 arun arun  93 Jan  1 23:05 .
+drwxr-xr-x. 6 root root  56 Jan  1 22:55 ..
+-rw-r--r--. 1 arun arun  18 Apr 30  2024 .bash_logout
+-rw-r--r--. 1 arun arun 141 Apr 30  2024 .bash_profile
+-rw-r--r--. 1 arun arun 492 Apr 30  2024 .bashrc
+drwx------. 2 arun arun  29 Jan  1 23:05 .ssh
+-rw-r--r--. 1 arun arun   8 Dec 30 22:29 welcome.txt
+
+/home/arun/.ssh:
+total 4
+drwx------. 2 arun arun 29 Jan  1 23:05 .
+drwx------. 3 arun arun 93 Jan  1 23:05 ..
+-rw-------. 1 arun arun 90 Jan  1 23:05 authorized_keys

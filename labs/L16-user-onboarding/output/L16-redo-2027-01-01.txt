@@ -1,0 +1,373 @@
+Script started on 2027-01-01 22:55:03+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="135" LINES="32"]
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo useradd -c "arun lab user" arun[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo useradd -c "arun lab user" arun[1P[1@C[1P[1@c
+[?2004l[sudo] password for rocky: 
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ getent passwd arun
+[?2004larun:x:1003:1004:arun lab user:/home/arun:/bin/bash
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ sudo passwd arun 
+[?2004lChanging password for user arun.
+New password: 
+BAD PASSWORD: The password is shorter than 8 characters
+Retype new password: 
+passwd: all authentication tokens updated successfully.
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo usermod -aG webdevs arun[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo usermod -aG webdevs arun
+[?2004l]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ sudo usermod -aG webdevs arun[12Ppasswd arun getent passwd arun
+[?2004larun:x:1003:1004:arun lab user:/home/arun:/bin/bash
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo chage -d 0 arun[27msudo chage -d 0 arun
+[?2004l]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo chage -l arun[27msudo chage -l arun
+[?2004lLast password change					: password must be changed
+Password expires					: password must be changed
+Password inactive					: password must be changed
+Account expires						: never
+Minimum number of days between password change		: 0
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7mid arun[27mid arun
+[?2004luid=1003(arun) gid=1004(arun) groups=1004(arun),1001(webdevs)
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ [7msudo ls -a /home/arun[27msudo ls -a /home/arun
+[?2004l.  ..  .bash_logout  .bash_profile  .bashrc  welcome.txt
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ man usermod | ge[Krep m
+[?2004lUSERMOD(8)                                           Syste[01;31m[Km[m[K Manage[01;31m[Km[m[Kent Co[01;31m[Km[m[K[01;31m[Km[m[Kands                                          USERMOD(8)
+       user[01;31m[Km[m[Kod - [01;31m[Km[m[Kodify a user account
+       user[01;31m[Km[m[Kod [options] LOGIN
+       The user[01;31m[Km[m[Kod co[01;31m[Km[m[K[01;31m[Km[m[Kand [01;31m[Km[m[Kodifies the syste[01;31m[Km[m[K account files to reflect the changes that are specified on the co[01;31m[Km[m[K[01;31m[Km[m[Kand line.
+       The options which apply to the user[01;31m[Km[m[Kod co[01;31m[Km[m[K[01;31m[Km[m[Kand are:
+           Add the user to the supple[01;31m[Km[m[Kentary group(s). Use only with the -G option.
+       -b, --badna[01;31m[Km[m[Ke
+           Allow na[01;31m[Km[m[Kes that do not confor[01;31m[Km[m[K to standards.
+       -c, --co[01;31m[Km[m[K[01;31m[Km[m[Kent COMMENT
+           The new value of the user's password file co[01;31m[Km[m[K[01;31m[Km[m[Kent field. It is nor[01;31m[Km[m[Kally [01;31m[Km[m[Kodified using the chfn(1) utility.
+       -d, --ho[01;31m[Km[m[Ke HOME_DIR
+           If the -[01;31m[Km[m[K option is given, the contents of the current ho[01;31m[Km[m[Ke directory will be [01;31m[Km[m[Koved to the new ho[01;31m[Km[m[Ke directory, which is
+           created if it does not already exist. If the current ho[01;31m[Km[m[Ke directory does not exist the new ho[01;31m[Km[m[Ke directory will not be
+           The date on which the user account will be disabled. The date is specified in the for[01;31m[Km[m[Kat YYYY-MM-DD.
+           An e[01;31m[Km[m[Kpty EXPIRE_DATE argu[01;31m[Km[m[Kent will disable the expiration of the account.
+           The nu[01;31m[Km[m[Kber of days after a password expires until the account is per[01;31m[Km[m[Kanently disabled.
+           The group na[01;31m[Km[m[Ke or nu[01;31m[Km[m[Kber of the user's new initial login group. The group [01;31m[Km[m[Kust exist.
+           Any file fro[01;31m[Km[m[K the user's ho[01;31m[Km[m[Ke directory owned by the previous pri[01;31m[Km[m[Kary group of the user will be owned by this new group.
+           The group ownership of files outside of the user's ho[01;31m[Km[m[Ke directory [01;31m[Km[m[Kust be fixed [01;31m[Km[m[Kanually.
+           The change of the group ownership of files inside of the user's ho[01;31m[Km[m[Ke directory is also not done if the ho[01;31m[Km[m[Ke dir owner
+           uid is different fro[01;31m[Km[m[K the current or new user id. This is a safety [01;31m[Km[m[Keasure for special ho[01;31m[Km[m[Ke directories such as /.
+           A list of supple[01;31m[Km[m[Kentary groups which the user is also a [01;31m[Km[m[Ke[01;31m[Km[m[Kber of. Each group is separated fro[01;31m[Km[m[K the next by a co[01;31m[Km[m[K[01;31m[Km[m[Ka,
+           with no intervening whitespace. The groups are subject to the sa[01;31m[Km[m[Ke restrictions as the group given with the -g option.
+           If the user is currently a [01;31m[Km[m[Ke[01;31m[Km[m[Kber of a group which is not listed, the user will be re[01;31m[Km[m[Koved fro[01;31m[Km[m[K the group. This
+           behaviour can be changed via the -a option, which appends the user to the current supple[01;31m[Km[m[Kentary group list.
+           The na[01;31m[Km[m[Ke of the user will be changed fro[01;31m[Km[m[K LOGIN to NEW_LOGIN. Nothing else is changed. In particular, the user's ho[01;31m[Km[m[Ke
+           directory or [01;31m[Km[m[Kail spool should probably be rena[01;31m[Km[m[Ked [01;31m[Km[m[Kanually to reflect the new login na[01;31m[Km[m[Ke.
+       -[01;31m[Km[m[K, --[01;31m[Km[m[Kove-ho[01;31m[Km[m[Ke
+           Move the content of the user's ho[01;31m[Km[m[Ke directory to the new location. If the current ho[01;31m[Km[m[Ke directory does not exist the new
+           ho[01;31m[Km[m[Ke directory will not be created.
+           This option is only valid in co[01;31m[Km[m[Kbination with the -d (or --ho[01;31m[Km[m[Ke) option.
+           user[01;31m[Km[m[Kod will try to adapt the ownership of the files and to copy the [01;31m[Km[m[Kodes, ACL and extended attributes, but [01;31m[Km[m[Kanual
+           changes [01;31m[Km[m[Kight be needed afterwards.
+           Note: This option is not reco[01;31m[Km[m[K[01;31m[Km[m[Kended because the password (or encrypted password) will be visible by users listing the
+           You should [01;31m[Km[m[Kake sure the password respects the syste[01;31m[Km[m[K's password policy.
+           Apply changes in the CHROOT_DIR directory and use the configuration files fro[01;31m[Km[m[K the CHROOT_DIR directory.
+           Apply changes in the PREFIX_DIR directory and use the configuration files fro[01;31m[Km[m[K the PREFIX_DIR directory. This option
+           does not chroot and is intended for preparing a cross-co[01;31m[Km[m[Kpilation target. So[01;31m[Km[m[Ke li[01;31m[Km[m[Kitations: NIS and LDAP users/groups
+           The path of the user's new login shell. Setting this field to blank causes the syste[01;31m[Km[m[K to select the default login shell.
+           The new nu[01;31m[Km[m[Kerical value of the user's ID.
+           This value [01;31m[Km[m[Kust be unique, unless the -o option is used. The value [01;31m[Km[m[Kust be non-negative.
+           The user's [01;31m[Km[m[Kailbox, and any files which the user owns and which are located in the user's ho[01;31m[Km[m[Ke directory will have the
+           file user ID changed auto[01;31m[Km[m[Katically.
+           The ownership of files outside of the user's ho[01;31m[Km[m[Ke directory [01;31m[Km[m[Kust be fixed [01;31m[Km[m[Kanually.
+           The change of the user ownership of files inside of the user's ho[01;31m[Km[m[Ke directory is also not done if the ho[01;31m[Km[m[Ke dir owner uid
+           is different fro[01;31m[Km[m[K the current or new user id. This is a safety [01;31m[Km[m[Keasure for special ho[01;31m[Km[m[Ke directories such as /.
+           No checks will be perfor[01;31m[Km[m[Ked with regard to the UID_MIN, UID_MAX, SYS_UID_MIN, or SYS_UID_MAX fro[01;31m[Km[m[K /etc/login.defs.
+           Unlock a user's password. This re[01;31m[Km[m[Koves the '!' in front of the encrypted password. You can't use this option with -p or
+           exa[01;31m[Km[m[Kple to 99999, or to the EXPIRE value fro[01;31m[Km[m[K /etc/default/useradd).
+           This option [01;31m[Km[m[Kay be specified [01;31m[Km[m[Kultiple ti[01;31m[Km[m[Kes to add [01;31m[Km[m[Kultiple ranges to a users account.
+           No checks will be perfor[01;31m[Km[m[Ked with regard to SUB_UID_MIN, SUB_UID_MAX, or SUB_UID_COUNT fro[01;31m[Km[m[K /etc/login.defs.
+           Re[01;31m[Km[m[Kove a range of subordinate uids fro[01;31m[Km[m[K the user's account.
+           This option [01;31m[Km[m[Kay be specified [01;31m[Km[m[Kultiple ti[01;31m[Km[m[Kes to re[01;31m[Km[m[Kove [01;31m[Km[m[Kultiple ranges to a users account. When both --del-subuids and
+           --add-subuids are specified, the re[01;31m[Km[m[Koval of all subordinate uid ranges happens before any subordinate uid range is
+           No checks will be perfor[01;31m[Km[m[Ked with regard to SUB_UID_MIN, SUB_UID_MAX, or SUB_UID_COUNT fro[01;31m[Km[m[K /etc/login.defs.
+           This option [01;31m[Km[m[Kay be specified [01;31m[Km[m[Kultiple ti[01;31m[Km[m[Kes to add [01;31m[Km[m[Kultiple ranges to a users account.
+           No checks will be perfor[01;31m[Km[m[Ked with regard to SUB_GID_MIN, SUB_GID_MAX, or SUB_GID_COUNT fro[01;31m[Km[m[K /etc/login.defs.
+           Re[01;31m[Km[m[Kove a range of subordinate gids fro[01;31m[Km[m[K the user's account.
+           This option [01;31m[Km[m[Kay be specified [01;31m[Km[m[Kultiple ti[01;31m[Km[m[Kes to re[01;31m[Km[m[Kove [01;31m[Km[m[Kultiple ranges to a users account. When both --del-subgids and
+           --add-subgids are specified, the re[01;31m[Km[m[Koval of all subordinate gid ranges happens before any subordinate gid range is
+           No checks will be perfor[01;31m[Km[m[Ked with regard to SUB_GID_MIN, SUB_GID_MAX, or SUB_GID_COUNT fro[01;31m[Km[m[K /etc/login.defs.
+           A blank SEUSER will re[01;31m[Km[m[Kove the SELinux user [01;31m[Km[m[Kapping for user LOGIN (if any).
+       You [01;31m[Km[m[Kust [01;31m[Km[m[Kake certain that the na[01;31m[Km[m[Ked user is not executing any processes when this co[01;31m[Km[m[K[01;31m[Km[m[Kand is being executed if the user's
+       nu[01;31m[Km[m[Kerical user ID, the user's na[01;31m[Km[m[Ke, or the user's ho[01;31m[Km[m[Ke directory is being changed.  user[01;31m[Km[m[Kod checks this on Linux. On other
+       platfor[01;31m[Km[m[Ks it only uses ut[01;31m[Km[m[Kp to check if the user is logged in.
+       You [01;31m[Km[m[Kust change the owner of any crontab files or at jobs [01;31m[Km[m[Kanually.
+       You [01;31m[Km[m[Kust [01;31m[Km[m[Kake any changes involving NIS on the NIS server.
+       LASTLOG_UID_MAX (nu[01;31m[Km[m[Kber)
+           Highest user ID nu[01;31m[Km[m[Kber for which the lastlog entries should be updated. As higher user IDs are usually tracked by re[01;31m[Km[m[Kote
+           user identity and authentication services there is no need to create a huge sparse lastlog file for the[01;31m[Km[m[K.
+           No LASTLOG_UID_MAX option present in the configuration [01;31m[Km[m[Keans that there is no user ID li[01;31m[Km[m[Kit for writing lastlog entries.
+           The [01;31m[Km[m[Kail spool directory. This is needed to [01;31m[Km[m[Kanipulate the [01;31m[Km[m[Kailbox when its corresponding user account is [01;31m[Km[m[Kodified or
+           deleted. If not specified, a co[01;31m[Km[m[Kpile-ti[01;31m[Km[m[Ke default is used.
+           Defines the location of the users [01;31m[Km[m[Kail spool files relatively to their ho[01;31m[Km[m[Ke directory.
+       The MAIL_DIR and MAIL_FILE variables are used by useradd, user[01;31m[Km[m[Kod, and userdel to create, [01;31m[Km[m[Kove, or delete the user's [01;31m[Km[m[Kail
+       If MAIL_CHECK_ENAB is set to yes, they are also used to define the MAIL environ[01;31m[Km[m[Kent variable.
+       MAX_MEMBERS_PER_GROUP (nu[01;31m[Km[m[Kber)
+           Maxi[01;31m[Km[m[Ku[01;31m[Km[m[K [01;31m[Km[m[Ke[01;31m[Km[m[Kbers per group entry. When the [01;31m[Km[m[Kaxi[01;31m[Km[m[Ku[01;31m[Km[m[K is reached, a new group entry (line) is started in /etc/group (with
+           the sa[01;31m[Km[m[Ke na[01;31m[Km[m[Ke, sa[01;31m[Km[m[Ke password, and sa[01;31m[Km[m[Ke GID).
+           The default value is 0, [01;31m[Km[m[Keaning that there are no li[01;31m[Km[m[Kits in the nu[01;31m[Km[m[Kber of [01;31m[Km[m[Ke[01;31m[Km[m[Kbers in a group.
+           This feature (split group) per[01;31m[Km[m[Kits to li[01;31m[Km[m[Kit the length of lines in the group file. This is useful to [01;31m[Km[m[Kake sure that
+           If you need to enforce such li[01;31m[Km[m[Kit, you can use 25.
+           Note: split groups [01;31m[Km[m[Kay not be supported by all tools (even in the Shadow toolsuite). You should not use this variable
+       SUB_GID_MIN (nu[01;31m[Km[m[Kber), SUB_GID_MAX (nu[01;31m[Km[m[Kber), SUB_GID_COUNT (nu[01;31m[Km[m[Kber)
+           If /etc/subuid exists, the co[01;31m[Km[m[K[01;31m[Km[m[Kands useradd and newusers (unless the user already have subordinate group IDs) allocate
+           SUB_GID_COUNT unused group IDs fro[01;31m[Km[m[K the range SUB_GID_MIN to SUB_GID_MAX for each new user.
+       SUB_UID_MIN (nu[01;31m[Km[m[Kber), SUB_UID_MAX (nu[01;31m[Km[m[Kber), SUB_UID_COUNT (nu[01;31m[Km[m[Kber)
+           If /etc/subuid exists, the co[01;31m[Km[m[K[01;31m[Km[m[Kands useradd and newusers (unless the user already have subordinate user IDs) allocate
+           SUB_UID_COUNT unused user IDs fro[01;31m[Km[m[K the range SUB_UID_MIN to SUB_UID_MAX for each new user.
+           Group account infor[01;31m[Km[m[Kation.
+           Secure group account infor[01;31m[Km[m[Kation.
+           User account infor[01;31m[Km[m[Kation.
+           Secure user account infor[01;31m[Km[m[Kation.
+       chfn(1), chsh(1), passwd(1), crypt(3), gpasswd(8), groupadd(8), groupdel(8), group[01;31m[Km[m[Kod(8), login.defs(5), subgid(5),
+]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ u[Kman usermod
+[?2004l[?1049h[22;0;0t[?1h=USERMOD(8)                                           System Management Commands                                          USERMOD(8)[m
+[m
+[1mNAME[0m[m
+       usermod - modify a user account[m
+[m
+[1mSYNOPSIS[0m[m
+       [1musermod [22m[[4moptions[24m] [4mLOGIN[0m[m
+[m
+[1mDESCRIPTION[0m[m
+       The [1musermod [22mcommand modifies the system account files to reflect the changes that are specified on the command line.[m
+[m
+[1mOPTIONS[0m[m
+       The options which apply to the [1musermod [22mcommand are:[m
+[m
+       [1m-a[22m, [1m--append[0m[m
+           Add the user to the supplementary group(s). Use only with the [1m-G [22moption.[m
+[m
+       [1m-b[22m, [1m--badname[0m[m
+           Allow names that do not conform to standards.[m
+[m
+       [1m-c[22m, [1m--comment [4m[22mCOMMENT[0m[m
+           The new value of the user's password file comment field. It is normally modified using the [1mchfn[22m(1) utility.[m
+[m
+       [1m-d[22m, [1m--home [4m[22mHOME_DIR[0m[m
+           The user's new login directory.[m
+[m
+           If the [1m-m [22moption is given, the contents of the current home directory will be moved to the new home directory, which is[m
+           created if it does not already exist. If the current home directory does not exist the new home directory will not be[m
+           created.[m
+[m
+       [1m-e[22m, [1m--expiredate [4m[22mEXPIRE_DATE[0m[m
+[7m Manual page usermod(8) line 1 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The date on which the user account will be disabled. The date is specified in the format [4mYYYY-MM-DD[24m.[m
+[7m Manual page usermod(8) line 2 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 3 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           An empty [4mEXPIRE_DATE[24m argument will disable the expiration of the account.[m
+[7m Manual page usermod(8) line 4 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 5 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option requires a /etc/shadow file. A /etc/shadow entry will be created if there were none.[m
+[7m Manual page usermod(8) line 6 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 7 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-f[22m, [1m--inactive [4m[22mINACTIVE[0m[m
+[7m Manual page usermod(8) line 8 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The number of days after a password expires until the account is permanently disabled.[m
+[7m Manual page usermod(8) line 9 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 10 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           A value of 0 disables the account as soon as the password has expired, and a value of -1 disables the feature.[m
+[7m Manual page usermod(8) line 11 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 12 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option requires a /etc/shadow file. A /etc/shadow entry will be created if there were none.[m
+[7m Manual page usermod(8) line 13 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 14 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-g[22m, [1m--gid [4m[22mGROUP[0m[m
+[7m Manual page usermod(8) line 15 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The group name or number of the user's new initial login group. The group must exist.[m
+[7m Manual page usermod(8) line 16 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 17 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Any file from the user's home directory owned by the previous primary group of the user will be owned by this new group.[m
+[7m Manual page usermod(8) line 18 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 19 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The group ownership of files outside of the user's home directory must be fixed manually.[m
+[7m Manual page usermod(8) line 20 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 21 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The change of the group ownership of files inside of the user's home directory is also not done if the home dir owner[m
+[7m Manual page usermod(8) line 22 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           uid is different from the current or new user id. This is a safety measure for special home directories such as /.[m
+[7m Manual page usermod(8) line 23 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 24 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-G[22m, [1m--groups [4m[22mGROUP1[24m[[4m,GROUP2,...[24m[[4m,GROUPN[24m]]][m
+[7m Manual page usermod(8) line 25 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           A list of supplementary groups which the user is also a member of. Each group is separated from the next by a comma,[m
+[7m Manual page usermod(8) line 26 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           with no intervening whitespace. The groups are subject to the same restrictions as the group given with the [1m-g [22moption.[m
+[7m Manual page usermod(8) line 27 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 28 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           If the user is currently a member of a group which is not listed, the user will be removed from the group. This[m
+[7m Manual page usermod(8) line 29 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           behaviour can be changed via the [1m-a [22moption, which appends the user to the current supplementary group list.[m
+[7m Manual page usermod(8) line 30 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 31 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-l[22m, [1m--login [4m[22mNEW_LOGIN[0m[m
+[7m Manual page usermod(8) line 32 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The name of the user will be changed from [4mLOGIN[24m to [4mNEW_LOGIN[24m. Nothing else is changed. In particular, the user's home[m
+[7m Manual page usermod(8) line 33 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           directory or mail spool should probably be renamed manually to reflect the new login name.[m
+[7m Manual page usermod(8) line 34 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 35 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-L[22m, [1m--lock[0m[m
+[7m Manual page usermod(8) line 36 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Lock a user's password. This puts a '!' in front of the encrypted password, effectively disabling the password. You[m
+[7m Manual page usermod(8) line 37 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           can't use this option with [1m-p [22mor [1m-U[22m.[m
+[7m Manual page usermod(8) line 38 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 39 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Note: if you wish to lock the account (not only access with a password), you should also set the [4mEXPIRE_DATE[24m to [4m1[24m.[m
+[7m Manual page usermod(8) line 40 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 41 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-m[22m, [1m--move-home[0m[m
+[7m Manual page usermod(8) line 42 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Move the content of the user's home directory to the new location. If the current home directory does not exist the new[m
+[7m Manual page usermod(8) line 43 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           home directory will not be created.[m
+[7m Manual page usermod(8) line 44 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 45 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option is only valid in combination with the [1m-d [22m(or [1m--home[22m) option.[m
+[7m Manual page usermod(8) line 46 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 47 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1musermod [22mwill try to adapt the ownership of the files and to copy the modes, ACL and extended attributes, but manual[m
+[7m Manual page usermod(8) line 48 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           changes might be needed afterwards.[m
+[7m Manual page usermod(8) line 49 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 50 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-o[22m, [1m--non-unique[0m[m
+[7m Manual page usermod(8) line 51 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           When used with the [1m-u [22moption, this option allows to change the user ID to a non-unique value.[m
+[7m Manual page usermod(8) line 52 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 53 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-p[22m, [1m--password [4m[22mPASSWORD[0m[m
+[7m Manual page usermod(8) line 54 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The encrypted password, as returned by [1mcrypt[22m(3).[m
+[7m Manual page usermod(8) line 55 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 56 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1mNote: [22mThis option is not recommended because the password (or encrypted password) will be visible by users listing the[m
+[7m Manual page usermod(8) line 57 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           processes.[m
+[7m Manual page usermod(8) line 58 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 59 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           You should make sure the password respects the system's password policy.[m
+[7m Manual page usermod(8) line 60 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 61 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-R[22m, [1m--root [4m[22mCHROOT_DIR[0m[m
+[7m Manual page usermod(8) line 62 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Apply changes in the [4mCHROOT_DIR[24m directory and use the configuration files from the [4mCHROOT_DIR[24m directory.[m
+[7m Manual page usermod(8) line 63 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 64 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-P[22m, [1m--prefix [4m[22mPREFIX_DIR[0m[m
+[7m Manual page usermod(8) line 65 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Apply changes in the [4mPREFIX_DIR[24m directory and use the configuration files from the [4mPREFIX_DIR[24m directory. This option[m
+[7m Manual page usermod(8) line 66 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           does not chroot and is intended for preparing a cross-compilation target. Some limitations: NIS and LDAP users/groups[m
+[7m Manual page usermod(8) line 67 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           are not verified. PAM authentication is using the host files. No SELINUX support.[m
+[7m Manual page usermod(8) line 68 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 69 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-s[22m, [1m--shell [4m[22mSHELL[0m[m
+[7m Manual page usermod(8) line 70 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The path of the user's new login shell. Setting this field to blank causes the system to select the default login shell.[m
+[7m Manual page usermod(8) line 71 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 72 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-u[22m, [1m--uid [4m[22mUID[0m[m
+[7m Manual page usermod(8) line 73 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The new numerical value of the user's ID.[m
+[7m Manual page usermod(8) line 74 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 75 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This value must be unique, unless the [1m-o [22moption is used. The value must be non-negative.[m
+[7m Manual page usermod(8) line 76 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 77 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The user's mailbox, and any files which the user owns and which are located in the user's home directory will have the[m
+[7m Manual page usermod(8) line 78 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           file user ID changed automatically.[m
+[7m Manual page usermod(8) line 79 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 80 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The ownership of files outside of the user's home directory must be fixed manually.[m
+[7m Manual page usermod(8) line 81 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 82 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The change of the user ownership of files inside of the user's home directory is also not done if the home dir owner uid[m
+[7m Manual page usermod(8) line 83 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           is different from the current or new user id. This is a safety measure for special home directories such as /.[m
+[7m Manual page usermod(8) line 84 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 85 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No checks will be performed with regard to the [1mUID_MIN[22m, [1mUID_MAX[22m, [1mSYS_UID_MIN[22m, or [1mSYS_UID_MAX [22mfrom /etc/login.defs.[m
+[7m Manual page usermod(8) line 86 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 87 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-U[22m, [1m--unlock[0m[m
+[7m Manual page usermod(8) line 88 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Unlock a user's password. This removes the '!' in front of the encrypted password. You can't use this option with [1m-p [22mor[m
+[7m Manual page usermod(8) line 89 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1m-L[22m.[m
+[7m Manual page usermod(8) line 90 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 91 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Note: if you wish to unlock the account (not only access with a password), you should also set the [4mEXPIRE_DATE[24m (for[m
+[7m Manual page usermod(8) line 92 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           example to [4m99999[24m, or to the [1mEXPIRE [22mvalue from /etc/default/useradd).[m
+[7m Manual page usermod(8) line 93 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 94 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-v[22m, [1m--add-subuids [4m[22mFIRST[24m-[4mLAST[0m[m
+[7m Manual page usermod(8) line 95 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Add a range of subordinate uids to the user's account.[m
+[7m Manual page usermod(8) line 96 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 97 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option may be specified multiple times to add multiple ranges to a users account.[m
+[7m Manual page usermod(8) line 98 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 99 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No checks will be performed with regard to [1mSUB_UID_MIN[22m, [1mSUB_UID_MAX[22m, or [1mSUB_UID_COUNT [22mfrom /etc/login.defs.[m
+[7m Manual page usermod(8) line 100 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 101 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-V[22m, [1m--del-subuids [4m[22mFIRST[24m-[4mLAST[0m[m
+[7m Manual page usermod(8) line 102 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Remove a range of subordinate uids from the user's account.[m
+[7m Manual page usermod(8) line 103 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 104 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option may be specified multiple times to remove multiple ranges to a users account. When both [1m--del-subuids [22mand[m
+[7m Manual page usermod(8) line 105 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1m--add-subuids [22mare specified, the removal of all subordinate uid ranges happens before any subordinate uid range is[m
+[7m Manual page usermod(8) line 106 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           added.[m
+[7m Manual page usermod(8) line 107 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 108 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No checks will be performed with regard to [1mSUB_UID_MIN[22m, [1mSUB_UID_MAX[22m, or [1mSUB_UID_COUNT [22mfrom /etc/login.defs.[m
+[7m Manual page usermod(8) line 109 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 110 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-w[22m, [1m--add-subgids [4m[22mFIRST[24m-[4mLAST[0m[m
+[7m Manual page usermod(8) line 111 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Add a range of subordinate gids to the user's account.[m
+[7m Manual page usermod(8) line 112 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 113 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option may be specified multiple times to add multiple ranges to a users account.[m
+[7m Manual page usermod(8) line 114 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 115 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No checks will be performed with regard to [1mSUB_GID_MIN[22m, [1mSUB_GID_MAX[22m, or [1mSUB_GID_COUNT [22mfrom /etc/login.defs.[m
+[7m Manual page usermod(8) line 116 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 117 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-W[22m, [1m--del-subgids [4m[22mFIRST[24m-[4mLAST[0m[m
+[7m Manual page usermod(8) line 118 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Remove a range of subordinate gids from the user's account.[m
+[7m Manual page usermod(8) line 119 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 120 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This option may be specified multiple times to remove multiple ranges to a users account. When both [1m--del-subgids [22mand[m
+[7m Manual page usermod(8) line 121 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1m--add-subgids [22mare specified, the removal of all subordinate gid ranges happens before any subordinate gid range is[m
+[7m Manual page usermod(8) line 122 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           added.[m
+[7m Manual page usermod(8) line 123 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 124 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No checks will be performed with regard to [1mSUB_GID_MIN[22m, [1mSUB_GID_MAX[22m, or [1mSUB_GID_COUNT [22mfrom /etc/login.defs.[m
+[7m Manual page usermod(8) line 125 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 126 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1m-Z[22m, [1m--selinux-user [4m[22mSEUSER[0m[m
+[7m Manual page usermod(8) line 127 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The new SELinux user for the user's login.[m
+[7m Manual page usermod(8) line 128 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 129 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           A blank [4mSEUSER[24m will remove the SELinux user mapping for user [4mLOGIN[24m (if any).[m
+[7m Manual page usermod(8) line 130 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 131 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[1mCAVEATS[0m[m
+[7m Manual page usermod(8) line 132 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       You must make certain that the named user is not executing any processes when this command is being executed if the user's[m
+[7m Manual page usermod(8) line 133 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       numerical user ID, the user's name, or the user's home directory is being changed.  [1musermod [22mchecks this on Linux. On other[m
+[7m Manual page usermod(8) line 134 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       platforms it only uses utmp to check if the user is logged in.[m
+[7m Manual page usermod(8) line 135 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 136 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       You must change the owner of any [1mcrontab [22mfiles or [1mat [22mjobs manually.[m
+[7m Manual page usermod(8) line 137 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 138 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       You must make any changes involving NIS on the NIS server.[m
+[7m Manual page usermod(8) line 139 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 140 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[1mCONFIGURATION[0m[m
+[7m Manual page usermod(8) line 141 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       The following configuration variables in /etc/login.defs change the behavior of this tool:[m
+[7m Manual page usermod(8) line 142 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 143 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mLASTLOG_UID_MAX [22m(number)[m
+[7m Manual page usermod(8) line 144 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Highest user ID number for which the lastlog entries should be updated. As higher user IDs are usually tracked by remote[m
+[7m Manual page usermod(8) line 145 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           user identity and authentication services there is no need to create a huge sparse lastlog file for them.[m
+[7m Manual page usermod(8) line 146 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 147 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           No [1mLASTLOG_UID_MAX [22moption present in the configuration means that there is no user ID limit for writing lastlog entries.[m
+[7m Manual page usermod(8) line 148 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 149 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mMAIL_DIR [22m(string)[m
+[7m Manual page usermod(8) line 150 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The mail spool directory. This is needed to manipulate the mailbox when its corresponding user account is modified or[m
+[7m Manual page usermod(8) line 151 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           deleted. If not specified, a compile-time default is used.[m
+[7m Manual page usermod(8) line 152 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 153 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mMAIL_FILE [22m(string)[m
+[7m Manual page usermod(8) line 154 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Defines the location of the users mail spool files relatively to their home directory.[m
+[7m Manual page usermod(8) line 155 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 156 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       The [1mMAIL_DIR [22mand [1mMAIL_FILE [22mvariables are used by [1museradd[22m, [1musermod[22m, and [1muserdel [22mto create, move, or delete the user's mail[m
+[7m Manual page usermod(8) line 157 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       spool.[m
+[7m Manual page usermod(8) line 158 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 159 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       If [1mMAIL_CHECK_ENAB [22mis set to [4myes[24m, they are also used to define the [1mMAIL [22menvironment variable.[m
+[7m Manual page usermod(8) line 160 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 161 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mMAX_MEMBERS_PER_GROUP [22m(number)[m
+[7m Manual page usermod(8) line 162 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Maximum members per group entry. When the maximum is reached, a new group entry (line) is started in /etc/group (with[m
+[7m Manual page usermod(8) line 163 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           the same name, same password, and same GID).[m
+[7m Manual page usermod(8) line 164 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 165 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The default value is 0, meaning that there are no limits in the number of members in a group.[m
+[7m Manual page usermod(8) line 166 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 167 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           This feature (split group) permits to limit the length of lines in the group file. This is useful to make sure that[m
+[7m Manual page usermod(8) line 168 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           lines for NIS groups are not larger than 1024 characters.[m
+[7m Manual page usermod(8) line 169 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 170 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           If you need to enforce such limit, you can use 25.[m
+[7m Manual page usermod(8) line 171 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 172 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Note: split groups may not be supported by all tools (even in the Shadow toolsuite). You should not use this variable[m
+[7m Manual page usermod(8) line 173 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           unless you really need it.[m
+[7m Manual page usermod(8) line 174 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 175 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mSUB_GID_MIN [22m(number), [1mSUB_GID_MAX [22m(number), [1mSUB_GID_COUNT [22m(number)[m
+[7m Manual page usermod(8) line 176 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           If /etc/subuid exists, the commands [1museradd [22mand [1mnewusers [22m(unless the user already have subordinate group IDs) allocate[m
+[7m Manual page usermod(8) line 177 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1mSUB_GID_COUNT [22munused group IDs from the range [1mSUB_GID_MIN [22mto [1mSUB_GID_MAX [22mfor each new user.[m
+[7m Manual page usermod(8) line 178 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 179 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The default values for [1mSUB_GID_MIN[22m, [1mSUB_GID_MAX[22m, [1mSUB_GID_COUNT [22mare respectively 100000, 600100000 and 65536.[m
+[7m Manual page usermod(8) line 180 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 181 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mSUB_UID_MIN [22m(number), [1mSUB_UID_MAX [22m(number), [1mSUB_UID_COUNT [22m(number)[m
+[7m Manual page usermod(8) line 182 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           If /etc/subuid exists, the commands [1museradd [22mand [1mnewusers [22m(unless the user already have subordinate user IDs) allocate[m
+[7m Manual page usermod(8) line 183 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           [1mSUB_UID_COUNT [22munused user IDs from the range [1mSUB_UID_MIN [22mto [1mSUB_UID_MAX [22mfor each new user.[m
+[7m Manual page usermod(8) line 184 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 185 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           The default values for [1mSUB_UID_MIN[22m, [1mSUB_UID_MAX[22m, [1mSUB_UID_COUNT [22mare respectively 100000, 600100000 and 65536.[m
+[7m Manual page usermod(8) line 186 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 187 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[1mFILES[0m[m
+[7m Manual page usermod(8) line 188 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/group[m
+[7m Manual page usermod(8) line 189 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Group account information.[m
+[7m Manual page usermod(8) line 190 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 191 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/gshadow[m
+[7m Manual page usermod(8) line 192 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Secure group account information.[m
+[7m Manual page usermod(8) line 193 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 194 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/login.defs[m
+[7m Manual page usermod(8) line 195 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Shadow password suite configuration.[m
+[7m Manual page usermod(8) line 196 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 197 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/passwd[m
+[7m Manual page usermod(8) line 198 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           User account information.[m
+[7m Manual page usermod(8) line 199 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 200 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/shadow[m
+[7m Manual page usermod(8) line 201 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Secure user account information.[m
+[7m Manual page usermod(8) line 202 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 203 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/subgid[m
+[7m Manual page usermod(8) line 204 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Per user subordinate group IDs.[m
+[7m Manual page usermod(8) line 205 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 206 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       /etc/subuid[m
+[7m Manual page usermod(8) line 207 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K           Per user subordinate user IDs.[m
+[7m Manual page usermod(8) line 208 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 209 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[1mSEE ALSO[0m[m
+[7m Manual page usermod(8) line 210 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1mchfn[22m(1), [1mchsh[22m(1), [1mpasswd[22m(1), [1mcrypt[22m(3), [1mgpasswd[22m(8), [1mgroupadd[22m(8), [1mgroupdel[22m(8), [1mgroupmod[22m(8), [1mlogin.defs[22m(5), [1msubgid[22m(5),[m
+[7m Manual page usermod(8) line 211 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K       [1msubuid[22m(5), [1museradd[22m(8), [1muserdel[22m(8).[m
+[7m Manual page usermod(8) line 212 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[m
+[7m Manual page usermod(8) line 213 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[Kshadow-utils 4.9                                             05/15/2026                                                  USERMOD(8)[m
+[7m Manual page usermod(8) line 214 (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K [KESCESC[KOO[KBB[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K[7m Manual page usermod(8) line 214/244 (END) (press h for help or q to quit)[27m[K[K[?1l>[?1049l[23;0;0t]0;rocky@localhost:~[?2004h[rocky@localhost ~]$ 
+Display all 1185 possibilities? (y or n)
+[rocky@localhost ~]$ [7mexit[27mexit
+[?2004lexit
+
+Script done on 2027-01-01 23:02:07+05:30 [COMMAND_EXIT_CODE="0"]
