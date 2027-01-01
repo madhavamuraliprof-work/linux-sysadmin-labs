@@ -5,7 +5,7 @@ I only add an entry after I finish the lab and can repeat it without help.
 
 ## Entries
 
-### Amending the wrong commit after a revert (G05)
+### Amending the wrong commit after a revert (Git history drill)
 - I check: `git log --oneline -4` and `git reflog --date=short` to see the `revert:`, the `commit (amend): Revert ...`, and where `HEAD` points
 - I confirm: in my recorded reflog, `c8ab6c4` reverted `42905da` and `e59a4eb` amended that revert; the final `git log` shows `015faea` directly above `a4d5e9d` with the message `logs checking  incident report fixed`
 - I fix: reset back to the logs commit (`42905da`) and run `git commit --amend` on that commit to change only its message, instead of amending a revert commit
@@ -37,7 +37,3 @@ I only add an entry after I finish the lab and can repeat it without help.
 - I fix: `sudo semanage fcontext -a -t httpd_sys_content_t "<dir>(/.*)?" && sudo restorecon -Rv <dir>`; for custom ports add `sudo semanage port -a -t http_port_t -p tcp <port>`. If `semanage` is missing, install `policycoreutils-python-utils`.
 - I verify: `ls -Zd` shows `httpd_sys_content_t` and `curl -i http://localhost:8080/` returns `HTTP/1.1 200 OK`.
 - Source lab: R16
-
-### Recent systemd logs (correct `journalctl` syntax)
-- I check: `journalctl -n 15` or `journalctl -u nginx -n 15`; for a crash, `journalctl -xeu nginx.service`
-- I confirm: `-n 15` prints the last 15 journal lines; `tail` is for files, not a `journalctl` subcommand

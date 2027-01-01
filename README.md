@@ -13,7 +13,7 @@ Hands-on Linux system administration practice on a 2-node virtual testbed (**Roc
 - **Git lab:** `git-basics` — recorded Git log, tags, and reflog from my practice repo.
 - `INCIDENT_NOTES.md` — short root-cause note from a Git history mistake.
 - `RUNBOOKS.md` — short "symptom -> check -> fix" notes I can repeat without help.
-- **In progress:** `L16` user onboarding (users, groups, password expiry, /etc/skel done; SSH key deployed (`ssh-copy-id`)).
+- **In progress:** L16 user onboarding (`labs/L16-user-onboarding/`) — users, groups, password expiry, `/etc/skel`, and SSH key authentication verified (solo redo pending).
 
 ## Proof & Verification
-Each lab folder has `README.md` and `output/` with dated raw `script` captures from my runs.
+Each lab folder has `README.md` and `output/` with dated terminal captures from my runs.
