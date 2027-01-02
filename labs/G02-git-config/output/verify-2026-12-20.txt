@@ -1,0 +1,23 @@
+===VERIFY G02 2026-12-20===
+===PWD===
+/home/kali/labex-work/Git
+===BRANCH===
+master
+===STATUS===
+===LOCAL_NAME===
+Madhavamurali
+===LOCAL_EMAIL===
+<redacted>
+===EFFECTIVE_NAME===
+Madhavamurali
+===EFFECTIVE_EMAIL===
+<redacted>
+===SHOW_ORIGIN_USER===
+file:/home/kali/.gitconfig	user.email=<redacted>
+file:/home/kali/.gitconfig	user.name=madhavamuraliprof
+file:.git/config	user.name=Madhavamurali
+file:.git/config	user.email=<redacted>
+===GLOBAL_NAME===
+madhavamuraliprof
+===GLOBAL_EMAIL===
+<redacted>

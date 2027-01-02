@@ -1,0 +1,55 @@
+Script started on 2026-12-25 18:57:28+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="135" LINES="32"]
+[rocky@localhost ~]$ ^[[200~mkdir -p ~/labex-work/L08 && cd ~/labex-work/L08~tail -n 15 ~/L11-logs-2026-12-25.txtmkdir -p ~/labex-work/L08 && cd ~/labex-work/L08mkdir -p ~/labex-work/L08 && cd ~/labex-work/L08
+[rocky@localhost L08]$ ls
+[rocky@localhost L08]$ ls
+[rocky@localhost L08]$ sudo dnf install -y nginx
+sudo groupadd -f webdevs
+sudo usermod -aG webdevs rocky
+sudo mkdir -p /var/www/northstar-status
+echo "<h1>Northstar Logistics - Status OK</h1>" | sudo tee /var/www/northstar-status/index.html > /dev/null
+sudo chown -R root:root /var/www/northstar-status
+sudo chmod 700 /var/www/northstar-status
+sudo chmod 600 /var/www/northstar-status/index.html
+sudo dnf install -y nginx
+sudo groupadd -f webdevs
+sudo usermod -aG webdevs rocky
+sudo mkdir -p /var/www/northstar-status
+echo "<h1>Northstar Logistics - Status OK</h1>" | sudo tee /var/www/northstar-status/index.html > /dev/null
+sudo chown -R root:root /var/www/northstar-status
+sudo chmod 700 /var/www/northstar-status
+sudo chmod 600 /var/www/northstar-status/index.html
+
+[sudo] password for rocky: 
+Rocky Linux 9 - BaseOS                               [===                                            ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [===                                            ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [   ===                                         ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [      ===                                      ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [         ===                                   ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [            ===                                ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [               ===                             ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [                  ===                          ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [                     ===                       ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [                        ===                    ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                               [                           ===                 ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - BaseOS                                                                                 931  B/s | 4.3 kB     00:04    
+Rocky Linux 9 - AppStream                            [                              ===              ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppStream                            [                                 ===           ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppStream                            [                                    ===        ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppStream                            [                                       ===     ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppStream                            [                                          ===  ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - AppStream                        54% [=========================-                     ] 8.5 kB/s | 2.6 kB     00:00 ETARocky Linux 9 - AppStream                                                                              2.3 kB/s | 4.8 kB     00:02    
+Rocky Linux 9 - Extras                               [===                                            ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extras                               [===                                            ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extras                               [   ===                                         ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extras                               [      ===                                      ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extras                               [         ===                                   ] ---  B/s |   0  B     --:-- ETARocky Linux 9 - Extras                                                                                 1.8 kB/s | 3.1 kB     00:01    
+Package nginx-2:1.20.1-32.el9_9.2.rocky.0.1.x86_64 is already installed.
+Dependencies resolved.
+Nothing to do.
+Complete!
+[rocky@localhost L08]$ ls -ld /var/www/northstar-status /var/www/northstar-status/index.htmlls -ld /var/www/northstar-status /var/www/northstar-status/index.html
+ls: cannot access '/var/www/northstar-status/index.html': Permission denied
+drwx------. 2 root root 24 Dec 25 18:58 /var/www/northstar-status
+[rocky@localhost L08]$ namei -l /var/www/northstar-status/index.htmlnamei -l /var/www/northstar-status/index.html
+f: /var/www/northstar-status/index.html
+dr-xr-xr-x root root /
+drwxr-xr-x root root var
+drwxr-xr-x root root www
+drwx------ root root northstar-status
+                     index.html - Permission denied
+[rocky@localhost L08]$ sudo chown -R nginx /var/www/northstar-statussudo chown -R nginx /var/www/northstar-status
+[rocky@localhost L08]$ sudo chgrp -R webdevs /var/www/northstar-statussudo chgrp -R webdevs /var/www/northstar-status
+[rocky@localhost L08]$ sudo chmod 2750 /var/www/northstar-status
+sudo chmod 2750 /var/www/northstar-status
+
+[rocky@localhost L08]$ sudo chmod 640 /var/www/northstar-status/index.html
+sudo chmod 640 /var/www/northstar-status/index.html
+
+[rocky@localhost L08]$ ls -ld /var/www/northstar-statusls -ld /var/www/northstar-status
+drwxr-s---. 2 nginx webdevs 24 Dec 25 18:58 /var/www/northstar-status
+[rocky@localhost L08]$ sudo ls -l /var/www/northstar-status/index.htmlsudo ls -l /var/www/northstar-status/index.html
+[sudo] password for rocky: 
+Sorry, try again.
+[sudo] password for rocky: 
+-rw-r-----. 1 nginx webdevs 41 Dec 25 18:58 /var/www/northstar-status/index.html
+[rocky@localhost L08]$ sudo touch /var/www/northstar-status/test-deploy.txt
