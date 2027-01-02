@@ -1,0 +1,31 @@
+Script started on 2027-01-02 23:13:39+05:30 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="135" LINES="32"]
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# [7msudo mv /home/rocky/anu /etc/skel/policy.txt[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo mv /home/rocky/anu /etc/skel/policy.txt
+[?2004l]0;root@localhost:/home/anu[?2004h[root@localhost anu]# [7msudo cp /etc/skel/policy.txt /home/anu/[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Csudo cp /etc/skel/policy.txt /home/anu/
+[?2004l]0;root@localhost:/home/anu[?2004h[root@localhost anu]# [7msudo ls -l /home/anu[27msudo ls -l /home/anu
+[?2004ltotal 0
+-rw-r--r--. 1 root root 0 Jan  2 23:14 policy.txt
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# [7mcd ~/labex-work/sysadmin-devops-labs-public[27m[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccd ~/labex-work/sysadmin-devops-labs-public
+[?2004lbash: cd: /root/labex-work/sysadmin-devops-labs-public: No such file or directory
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# cd ~/labex-work/sysadmin-devops-labs-public[1P/labex-work/sysadmin-devops-labs-public[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lbash: cd: /labex-work/sysadmin-devops-labs-public: No such file or directory
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# cd la[K[K[K[K[Kls -la
+[?2004ltotal 12
+drwx------. 2 anu  anu   80 Jan  2 23:14 [0m[01;34m.[0m
+drwxr-xr-x. 7 root root  67 Jan  2 23:10 [01;34m..[0m
+-rw-r--r--. 1 anu  anu   18 Apr 30  2024 .bash_logout
+-rw-r--r--. 1 anu  anu  141 Apr 30  2024 .bash_profile
+-rw-r--r--. 1 anu  anu  492 Apr 30  2024 .bashrc
+-rw-r--r--. 1 root root   0 Jan  2 23:14 policy.txt
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# chown anu:anu policy.txt 
+[?2004l]0;root@localhost:/home/anu[?2004h[root@localhost anu]# chown anu:anu policy.txt [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -la[K
+[?2004ltotal 12
+drwx------. 2 anu  anu   80 Jan  2 23:14 [0m[01;34m.[0m
+drwxr-xr-x. 7 root root  67 Jan  2 23:10 [01;34m..[0m
+-rw-r--r--. 1 anu  anu   18 Apr 30  2024 .bash_logout
+-rw-r--r--. 1 anu  anu  141 Apr 30  2024 .bash_profile
+-rw-r--r--. 1 anu  anu  492 Apr 30  2024 .bashrc
+-rw-r--r--. 1 anu  anu    0 Jan  2 23:14 policy.txt
+]0;root@localhost:/home/anu[?2004h[root@localhost anu]# exit
+[?2004lexit
+
+Script done on 2027-01-02 23:16:21+05:30 [COMMAND_EXIT_CODE="0"]
