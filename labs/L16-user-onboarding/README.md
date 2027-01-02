@@ -13,6 +13,7 @@ I practiced basic Linux user onboarding on my Rocky Linux VM and saved terminal 
 - `output/L16-redo-2027-01-01.txt` — `script` capture (user creation, passwd, group add, chage, id, skel check; pager tail trimmed).
 - `output/L16-verify.txt` — `script` capture verifying `id`, `getent passwd`, `getent group`, and `chage -l`.
 - `output/L16-skel-verify.txt` — `script` capture verifying `/etc/skel` contents and new-home file layout.
+- `output/L16-skel-2027-01-02.txt`: copied a skel file to an existing user and fixed its ownership.
 - `output/ssh-key-verify-2026-12-31.txt` — `script` capture verifying key-based SSH login and `~/.ssh` permissions.
 
 ## Status
